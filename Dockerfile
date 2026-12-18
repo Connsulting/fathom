@@ -1,5 +1,5 @@
 # Fathom: one container serving the UI and the JSON API, data on a volume at /data.
-FROM node:24-slim@sha256:01d566e8d94d8c619591d78652babfccd3c6992a3dffa9ed5ab39e11cf6c70e9
+FROM node:24-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
 
 ENV NODE_ENV=production
 WORKDIR /app
